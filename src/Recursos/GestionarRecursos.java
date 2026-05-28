@@ -14,18 +14,19 @@ public class GestionarRecursos {
                 );
             case LIBRO:
                 return new Libro(
-                        ,
-                        correo,
-                        password,
-                        "Azul"
+                        Codigo,
+                        titulo,
+                        ISBN,
+                        Autor
                 );
 
             case REVISTA:
 
-                return new Moderador(
-                        username,
-                        correo,
-                        password
+                return new Revista(
+                        Codigo,
+                        titulo,
+                        NumeroEdicion,
+                        Editorial
                 );
 
             default:
@@ -36,7 +37,4 @@ public class GestionarRecursos {
         }
     }
 }
-    eliminar recursos.
-    Buscar por código y por fragmento de título sin distinguir mayúsculas.
-    Listar únicamente los recursos disponibles para préstamo.
 

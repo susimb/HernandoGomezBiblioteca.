@@ -41,8 +41,6 @@ public class Catalogo {
     public void setEstadoDisponibilidad(EstadoDisponiblidad estadoDisponibilidad) {
         EstadoDisponibilidad = estadoDisponibilidad;
     }
-
-    Contar cuantos recursos de un tipo dado están actualmente prestados.
 }
 
 
